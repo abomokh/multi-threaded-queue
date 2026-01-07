@@ -1,0 +1,4 @@
+# ignore all except for make and queue.c
+*.png
+*.txt
+*.pdf
